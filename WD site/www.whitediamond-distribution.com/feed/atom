@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:g-custom="http://base.google.com/cns/1.0">
+  <title>cher</title>
+  <link rel="alternate" href="http://www.whitediamond-distribution.com" />
+  <subtitle />
+  <entry>
+    <title>Wills &amp; Estates - Latest Updates</title>
+    <link rel="alternate" href="http://www.whitediamond-distribution.com/my-first-blog-post" />
+    <author>
+      <name>John  Miller</name>
+      <email>_dm_templates@dudamobile.com (John  Miller)</email>
+    </author>
+    <updated>2016-12-11T16:31:41Z</updated>
+    <published>2016-12-11T16:31:41Z</published>
+    <summary type="text" />
+    <g-custom:tags type="string" />
+  </entry>
+  <entry>
+    <title>No, the Internet is Not Your Best Source of Legal Advice</title>
+    <link rel="alternate" href="http://www.whitediamond-distribution.com/10-reasons-you-should-love-blogging" />
+    <author>
+      <name>John  Miller</name>
+      <email>_dm_templates@dudamobile.com (John  Miller)</email>
+    </author>
+    <updated>2016-12-11T16:31:41Z</updated>
+    <published>2016-12-11T16:31:41Z</published>
+    <summary type="text" />
+    <g-custom:tags type="string" />
+  </entry>
+</feed>

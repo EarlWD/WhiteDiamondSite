@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:g-custom="http://base.google.com/cns/1.0" version="2.0">
+  <channel>
+    <title>cher</title>
+    <link>http://www.whitediamond-distribution.com</link>
+    <description />
+    <atom:link href="http://www.whitediamond-distribution.com/feed/rss2" type="application/rss+xml" rel="self" />
+    <item>
+      <title>Wills &amp; Estates - Latest Updates</title>
+      <link>http://www.whitediamond-distribution.com/my-first-blog-post</link>
+      <description />
+      <pubDate>Sun, 11 Dec 2016 16:31:41 GMT</pubDate>
+      <author>_dm_templates@dudamobile.com (John  Miller)</author>
+      <guid>http://www.whitediamond-distribution.com/my-first-blog-post</guid>
+      <g-custom:tags type="string" />
+    </item>
+    <item>
+      <title>No, the Internet is Not Your Best Source of Legal Advice</title>
+      <link>http://www.whitediamond-distribution.com/10-reasons-you-should-love-blogging</link>
+      <description />
+      <pubDate>Sun, 11 Dec 2016 16:31:41 GMT</pubDate>
+      <author>_dm_templates@dudamobile.com (John  Miller)</author>
+      <guid>http://www.whitediamond-distribution.com/10-reasons-you-should-love-blogging</guid>
+      <g-custom:tags type="string" />
+    </item>
+  </channel>
+</rss>
